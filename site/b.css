@@ -165,3 +165,6 @@
 #pfb .foot .agenda .wr i,#pfb .foot .agenda .wr b.sec,#pfb .foot .agenda .wr svg.chev{visibility:hidden}
 #pfb .foot .agenda.s2 .wr i{visibility:visible}
 #pfb .foot .agenda.s3 .wr b.sec,#pfb .foot .agenda.s3 .wr svg.chev{visibility:visible}
+#pfb .proj:not(.on) .chv{display:none}
+#pfb .chv{display:flex}
+#pfb .proj{cursor:pointer}
