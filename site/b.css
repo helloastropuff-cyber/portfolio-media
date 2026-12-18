@@ -128,3 +128,5 @@
 #pfb .foot .lk{display:flex;align-items:center;justify-content:space-between;height:48px;padding:0 20px;box-sizing:border-box;border:1px solid #303031;border-radius:12px;background:#19191B;color:#F5F4F2;font:500 14px/1 Inter,system-ui,sans-serif;text-decoration:none;transition:background .15s,border-color .15s}
 #pfb .foot .lk:hover{background:#232326;border-color:#4a4a4d}
 #pfb .foot .lk:focus-visible{outline:2px solid #FF9D76;outline-offset:2px}
+#pfb .foot .links{flex-direction:row;width:auto;gap:12px}
+#pfb .foot .lk{width:200px;gap:16px}
