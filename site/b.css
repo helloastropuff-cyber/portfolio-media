@@ -145,3 +145,4 @@
 #pfb .foot .agenda .wr b{font-weight:400;color:#7d7d7d;margin-left:-2px}
 #pfb .foot .agenda .wr svg.chev{color:#7d7d7d;margin-left:-4px}
 #pfb .foot .agenda span{font-size:19px;font-weight:500;color:#8A8A8A}
+#pfb .foot .agenda span{min-height:114px}
