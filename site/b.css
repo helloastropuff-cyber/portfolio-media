@@ -139,3 +139,8 @@
 #pfb .foot .agenda .wr i{font-style:normal}
 @keyframes pfbspin{to{transform:rotate(360deg)}}
 #pfb .foot .agenda span.typing::after,#pfb .foot .agenda span:last-child::after{background:#D97757}
+#pfb .foot .agenda span{font:400 17px/2 -apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,system-ui,sans-serif}
+#pfb .foot .agenda .wr{gap:10px;font:400 15px/1 -apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,system-ui,sans-serif;color:#A3A3A3}
+#pfb .foot .agenda .wr svg.dots{fill:#D97757;animation:pfbspin 1.3s linear infinite}
+#pfb .foot .agenda .wr b{font-weight:400;color:#7d7d7d;margin-left:-2px}
+#pfb .foot .agenda .wr svg.chev{color:#7d7d7d;margin-left:-4px}
