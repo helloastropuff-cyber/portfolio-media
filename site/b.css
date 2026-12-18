@@ -122,3 +122,9 @@
 #pfb .foot .agenda span{font:400 15px/1.6 "JetBrains Mono",ui-monospace,monospace;letter-spacing:0;top:-8px;color:#BBBABE}
 #pfb .foot .agenda span.typing::after,#pfb .foot .agenda span:last-child::after{content:"";display:inline-block;width:8px;height:1.1em;margin-left:3px;vertical-align:text-bottom;background:#FF9D76;animation:pfbblink 1s steps(1) infinite}
 @keyframes pfbblink{50%{opacity:0}}
+#pfb .foot .agenda{flex:0 0 50%;max-width:50%;box-sizing:border-box;padding-right:24px}
+#pfb .foot .agenda span{font:400 17px/2 "Source Serif 4",Georgia,"Times New Roman",serif;color:#8C8C92;top:-8px}
+#pfb .foot .links{margin-left:auto;display:flex;flex-direction:column;gap:12px;width:min(340px,38%);flex:none}
+#pfb .foot .lk{display:flex;align-items:center;justify-content:space-between;height:48px;padding:0 20px;box-sizing:border-box;border:1px solid #303031;border-radius:12px;background:#19191B;color:#F5F4F2;font:500 14px/1 Inter,system-ui,sans-serif;text-decoration:none;transition:background .15s,border-color .15s}
+#pfb .foot .lk:hover{background:#232326;border-color:#4a4a4d}
+#pfb .foot .lk:focus-visible{outline:2px solid #FF9D76;outline-offset:2px}
