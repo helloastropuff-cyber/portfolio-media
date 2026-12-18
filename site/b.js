@@ -12,6 +12,8 @@ var $=function(id){return document.getElementById(id)};
 var pages=$('pfb-pages');
 D.forEach(function(p,k){var b=document.createElement('button');b.type='button';b.className='pg';b.innerHTML=ic('<path d="'+p.icon+'"/>')+'<span>'+esc(p.label)+'</span><em></em>';b.onclick=function(){go(k)};pages.appendChild(b)});
 [['Show the service map',5],['Why Grafana?',1],['Show me the growth story',9]].forEach(function(c){var b=document.createElement('button');b.type='button';b.className='chip';b.textContent=c[0];b.onclick=function(){go(c[1])};$('pfb-chips').appendChild(b)});
+var TT=0;function typeBar(el,t){clearTimeout(TT);el.setAttribute('aria-label',t);el.classList.add('typing');if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){el.textContent=t;el.classList.remove('typing');return}
+el.textContent='';var k=0;function step(){if(k>=t.length){el.classList.remove('typing');return}var ch=t.charAt(k++);el.textContent=t.slice(0,k);TT=setTimeout(step,/[.,]/.test(ch)?170:(ch===' '?30:22+Math.random()*22))}TT=setTimeout(step,250)}
 function render(){
 var c=D[i],m=$('pfb-media'),html='';
 if(c.kind==='img')html='<img src="'+c.src+'" alt="'+esc(c.alt)+'" decoding="async">';
@@ -20,7 +22,7 @@ else if(c.kind==='split'){var V=function(cl,u,al){return '<div class="half '+cl+
 else html='<div class="slot"><b>'+pad(i+1)+'</b><span>'+esc(c.label)+'</span></div>';
 m.innerHTML=html;var v=m.querySelector('video');if(v){v.muted=true;var pr=v.play();if(pr&&pr.catch)pr.catch(function(){})}
 $('pfb-crumb').textContent=c.label;
-$('pfb-eye').textContent=c.label;$('pfb-ag-l').textContent=c.label;if(c.ag)document.querySelector('#pfb-ag span').textContent=c.ag;else document.querySelector('#pfb-ag span').textContent=AG0;
+$('pfb-eye').textContent=c.label;$('pfb-ag-l').textContent=c.label;typeBar(document.querySelector('#pfb-ag span'),c.ag||AG0);
 $('pfb-cnt').textContent=pad(i+1)+' / '+pad(n);
 $('pfb-body').innerHTML=c.paras.map(function(t){return '<p>'+esc(t)+'</p>'}).join('');if(c.cap)$('pfb-body').innerHTML='<div class="caprow"><p>'+esc(c.cap)+'</p><p>'+esc(c.cap2||'')+'</p></div>';
 
