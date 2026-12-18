@@ -104,3 +104,5 @@
 #pfb .foot{height:176px}
 #pfb .foot .agenda span{font-size:26px}
 #pfb .foot .agenda span{-webkit-line-clamp:3}
+#pfb .foot .agenda em{display:none}
+#pfb .foot .agenda span{font-size:18px}
