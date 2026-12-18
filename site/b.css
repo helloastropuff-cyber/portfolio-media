@@ -72,3 +72,5 @@
 #pfb .slot{flex-direction:column;gap:6px;background:radial-gradient(120% 120% at 20% 10%,#26262A 0%,#19191B 60%)}
 #pfb .slot b{font:600 clamp(64px,9vw,140px)/1 Inter,sans-serif;letter-spacing:-.04em;color:#303033}
 #pfb .slot span{font:14px "JetBrains Mono",monospace;letter-spacing:.06em;color:#A5A5AB}
+
+#pfb .top{font:15px/1.4 "JetBrains Mono",monospace;color:#FF9D76}
