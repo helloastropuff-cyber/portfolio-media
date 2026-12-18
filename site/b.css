@@ -107,3 +107,4 @@
 #pfb .foot .agenda em{display:none}
 #pfb .foot .agenda span{font-size:18px}
 #pfb .foot .agenda span{font-size:26px}
+@media(min-width:768px){#pfb article{width:50%;min-width:360px}}
