@@ -32,6 +32,7 @@ $('pfb-body').innerHTML=(c.kick||c.h?'<div class="hh">'+(c.kick?'<div class="kic
 
 pagesEls.forEach(function(e,k){e.style.display=k===P?'':'none';$('pfb-p'+k).className='proj'+(k===P?' on':'')});$('pfb-proj').textContent=PN[P];
 [].forEach.call(pagesEls[P].children,function(b,k){b.className='pg'+(k===i?' on':'');if(k===i)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
+(function(){var sb=pagesEls[P],on=sb.children[i];if(on)sb.scrollTop=Math.max(0,on.offsetTop-sb.clientHeight/2+on.offsetHeight/2)})();
 $('pfb-prev').disabled=i===0;$('pfb-next').disabled=i===n-1;
 document.title=c.label+' \u00b7 '+PN[P]+' \u00b7 Moriel Drouianov';
 }
