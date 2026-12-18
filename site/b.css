@@ -118,3 +118,4 @@
 #pfb .caprow{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 #pfb .caprow p{margin:0}
 @media(max-width:767px){#pfb .caprow{grid-template-columns:1fr}}
+#pfb .foot .agenda span{font-size:20px;position:relative;top:-8px}
