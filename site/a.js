@@ -1,7 +1,7 @@
 (function(){
 var W='https://s3.amazonaws.com/webflow-prod-assets/6b17f5ec656118015080a24c/';
 var V='https://cdn.jsdelivr.net/gh/helloastropuff-cyber/portfolio-media@369deda0c0186e1abb832b28d6d033c5d14fc4d7/videos/';
-var G={hero:W+'6b17f9620ab93e2ac7731aad_gc-1-hero.jpg',early:W+'6b17f962b9ca7e0888db736c_gc-2-early.jpg',product:W+'6b17f962d45cae7e627d5162_gc-3-product.jpg',onboarding:W+'6b17f9624991e2571965ac65_gc-4-onboarding.jpg',billboard:W+'6b17f962cd3daa902db150fe_gc-5-billboard.jpg',redhouse:W+'6b17f96208ff82289a4ba07b_gc-6-redhouse.jpg',team:W+'6b17f96208ff82289a4ba082_gc-6-team.jpg',seriesc:W+'6b17f962400fc9aecc168ed3_gc-7-seriesc.jpg',productVideo:V+'workloads.mp4',installVideo:W+'6b1bd52011debbfd2a424184_install-gemini-ref-120.mp4'};
+var G={hero:W+'6b17f9620ab93e2ac7731aad_gc-1-hero.jpg',early:W+'6b17f962b9ca7e0888db736c_gc-2-early.jpg',product:W+'6b17f962d45cae7e627d5162_gc-3-product.jpg',onboarding:W+'6b17f9624991e2571965ac65_gc-4-onboarding.jpg',billboard:W+'6b17f962cd3daa902db150fe_gc-5-billboard.jpg',redhouse:W+'6b17f96208ff82289a4ba07b_gc-6-redhouse.jpg',team:W+'6b17f96208ff82289a4ba082_gc-6-team.jpg',seriesc:W+'6b17f962400fc9aecc168ed3_gc-7-seriesc.jpg',productVideo:V+'workloads.mp4',installVideo:'https://cdn.jsdelivr.net/gh/helloastropuff-cyber/portfolio-media@50ce555863f8b887ba95dbf81233584c4319422e/videos/terminal-deploy.mp4'};
 var ACC='#C6613F',INK='#17171C',BLACK='#050509';
 var P=[
 {id:'groundcover',title:'groundcover',role:'Lead product designer',dates:'2021 \u2013 2024',kpis:[['Joined','Seed stage'],['Tenure','3 years'],['Latest round','$100M'],['Team','9 \u2192 100']],slides:[
@@ -35,6 +35,7 @@ var css='#pfa,#pfa *{box-sizing:border-box}#pfa{position:fixed;inset:0;z-index:5
 +'#pfa .pm{position:relative;flex:1;min-width:0;padding-left:4px}'
 +'#pfa .pmb{max-width:100%;min-height:32px;padding:0 8px;border:0;border-radius:8px;background:transparent;display:inline-flex;align-items:center;gap:6px;font-size:14px;color:#FAF9F5}'
 +'#pfa .menu{position:absolute;left:4px;top:40px;z-index:5;min-width:220px;padding:4px;border-radius:12px;background:#2A2927;border:1px solid #363532;box-shadow:0 12px 32px rgba(0,0,0,.45);display:flex;flex-direction:column;gap:2px}'
++'#pfa .menu[hidden]{display:none}'
 +'#pfa .menu button{width:100%;min-height:36px;padding:6px 10px;border:0;border-radius:8px;background:transparent;text-align:left;font-size:14px;color:#C2C0B6}#pfa .menu button.on{background:rgba(250,249,245,.08);color:#FAF9F5}'
 +'#pfa .side{flex:1 1 0;min-height:160px;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#3A3935 transparent;padding:16px 16px 12px;display:flex;flex-direction:column;gap:18px}'
 +'#pfa .card{padding:12px;border-radius:12px;background:rgba(250,249,245,.05);display:flex;align-items:center;gap:12px}'
