@@ -107,3 +107,8 @@
 #pfb .foot .agenda em{display:none}
 #pfb .foot .agenda span{font-size:18px}
 #pfb .foot .agenda span{font-size:26px}
+
+#pfb .media.split,#pfb .media:has(.half){display:flex;gap:12px;background:transparent;box-shadow:none;border-radius:0;overflow:visible}
+#pfb .half{position:relative;flex:1 1 0;min-width:0;height:100%;border-radius:20px;overflow:hidden;background:#fff}
+#pfb .half video{position:absolute;top:0;left:0;width:calc(200% + 12px);height:100%;object-fit:cover}
+#pfb .half.r video{left:calc(-100% - 12px)}
