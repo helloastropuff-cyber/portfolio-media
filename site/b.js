@@ -35,4 +35,9 @@ var KW=[[/map|service|network|checkout|payment/i,5],[/grafana|plugin|first|scree
 $('pfb-ask').onsubmit=function(e){e.preventDefault();var q=$('pfb-in').value.trim();if(!q)return;var hit=-1;for(var k=0;k<KW.length;k++){if(KW[k][0].test(q)){hit=KW[k][1];break}}
 if(hit>=0){go(hit);$('pfb-msg').textContent='Here: '+D[hit].label+'.'}else{$('pfb-msg').textContent='I can\u2019t answer that yet. Try a chapter from the list, or ask about the service map, traces, growth or perspective.'}$('pfb-in').value=''};
 render();
+(function(){var seen={},q=[];var vs=[];D.forEach(function(c,k){if(c.kind==='vid'&&c.src)vs.push([k,c.src]);if(c.kind==='split'){if(c.src)vs.push([k,c.src]);if(c.src2)vs.push([k,c.src2])}});
+vs.sort(function(a,b){return Math.abs(a[0]-i)-Math.abs(b[0]-i)});
+var pre=document.createElement('div');pre.style.cssText='position:absolute;width:0;height:0;overflow:hidden;opacity:0;pointer-events:none';pre.setAttribute('aria-hidden','true');
+vs.forEach(function(p){if(seen[p[1]])return;seen[p[1]]=1;var v=document.createElement('video');v.muted=true;v.preload='auto';v.playsInline=true;v.src=p[1];pre.appendChild(v)});
+document.body.appendChild(pre)})();
 })();
