@@ -150,3 +150,4 @@
 #pfb .foot .agenda{flex:1 1 0;max-width:none;padding-right:0}
 #pfb .foot .agenda .wr{top:4px}
 #pfb .foot .agenda span{top:4px}
+#pfb .foot .agenda span{line-height:1.55;min-height:89px}
