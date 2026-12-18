@@ -168,3 +168,4 @@
 #pfb .proj:not(.on) .chv{display:none}
 #pfb .chv{display:flex}
 #pfb .proj{cursor:pointer}
+#pfb .foot{box-sizing:border-box;height:168px;padding-top:8px}
