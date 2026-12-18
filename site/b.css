@@ -169,3 +169,7 @@
 #pfb .chv{display:flex}
 #pfb .proj{cursor:pointer}
 #pfb .foot{box-sizing:border-box;height:168px;padding-top:8px}
+#pfb .eye{white-space:pre-wrap}
+#pfb .hh{display:flex;flex-direction:column;gap:10px}
+#pfb .kick{font:15px/1.4 "JetBrains Mono",monospace;color:#FF9D76;letter-spacing:0}
+#pfb .hd{margin:0;font:700 clamp(28px,2.7vw,40px)/1.1 Inter,system-ui,sans-serif;letter-spacing:-.035em;color:#F5F4F2;text-transform:uppercase}
