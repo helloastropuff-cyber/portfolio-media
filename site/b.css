@@ -74,3 +74,7 @@
 #pfb .slot span{font:14px "JetBrains Mono",monospace;letter-spacing:.06em;color:#A5A5AB}
 
 #pfb .top{font:15px/1.4 "JetBrains Mono",monospace;color:#FF9D76}
+
+#pfb .agenda{display:flex;gap:14px;align-items:baseline;padding-top:6px;font-size:clamp(14px,1.2vw,17px);line-height:1.6;color:#BBBABE}
+#pfb .agenda[hidden]{display:none}
+#pfb .agenda b{flex:none;font:500 12px "JetBrains Mono",monospace;letter-spacing:.12em;color:#A5A5AB}
