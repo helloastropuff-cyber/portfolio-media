@@ -162,3 +162,6 @@
 #pfb .foot .agenda .wr svg.chev{width:18px;height:18px}
 #pfb .foot .agenda .wr b.sec{font-size:19px;line-height:1;margin-left:0}
 #pfb .foot .agenda .wr svg.chev{width:14px;height:14px}
+#pfb .foot .agenda .wr i,#pfb .foot .agenda .wr b.sec,#pfb .foot .agenda .wr svg.chev{visibility:hidden}
+#pfb .foot .agenda.s2 .wr i{visibility:visible}
+#pfb .foot .agenda.s3 .wr b.sec,#pfb .foot .agenda.s3 .wr svg.chev{visibility:visible}
