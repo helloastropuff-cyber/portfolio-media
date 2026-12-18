@@ -66,3 +66,9 @@
 #pfb header{height:56px}
 #pfb .tb:not(.sq){display:none}
 }
+
+#pfb .soon{font:11px "JetBrains Mono",monospace;font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:#A5A5AB;border:1px solid #3A3A3C;border-radius:999px;padding:2px 8px}
+#pfb .proj{color:#BBBABE}#pfb .proj.on{color:#F5F4F2}
+#pfb .slot{flex-direction:column;gap:6px;background:radial-gradient(120% 120% at 20% 10%,#26262A 0%,#19191B 60%)}
+#pfb .slot b{font:600 clamp(64px,9vw,140px)/1 Inter,sans-serif;letter-spacing:-.04em;color:#303033}
+#pfb .slot span{font:14px "JetBrains Mono",monospace;letter-spacing:.06em;color:#A5A5AB}
