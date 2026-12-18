@@ -182,3 +182,4 @@
 #pfb .media{aspect-ratio:var(--r,1.687)/1;width:min(100%,calc(100cqh*var(--r,1.687)))}
 #pfb header,#pfb .foot{padding-left:var(--al,clamp(20px,3vw,40px));padding-right:var(--ar,clamp(20px,3vw,40px))}
 #pfb .foot .links{padding:4px 0 0}
+#pfb .foot{background:rgba(25,25,25,.9)}
