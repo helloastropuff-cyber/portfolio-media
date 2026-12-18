@@ -100,3 +100,4 @@
 #pfb .foot .agenda{font-size:20px;flex-direction:column;align-items:flex-start;gap:4px;justify-content:center}
 #pfb .foot .agenda em{font:normal 15px/1.4 "JetBrains Mono",monospace;color:#FF9D76}
 #pfb .foot .agenda span{-webkit-line-clamp:2}
+#pfb .foot{height:132px}
