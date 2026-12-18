@@ -36,7 +36,7 @@
 #pfb .hb{display:flex;gap:8px}
 #pfb .tb{min-height:40px;padding:0 14px;border:1px solid #303031;border-radius:10px;background:transparent;display:inline-flex;align-items:center;gap:8px;font-size:14px;color:#F5F4F2}
 #pfb .tb.sq{min-width:40px;padding:0;justify-content:center}
-#pfb{--pt:14px}
+#pfb{--pt:clamp(20px,3.4vw,48px)}
 #pfb .scroll{flex:1 1 0;min-height:0;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#3A3A3C transparent;padding:var(--pt) 40px 56px}
 #pfb article{width:100%;margin:0 auto;max-width:max(576px,calc((100vh - 72px - var(--pt) - 200px) * 1.687 * 1.2));display:flex;flex-direction:column;gap:14px}
 #pfb .media{position:relative;width:100%;aspect-ratio:1.687/1;border-radius:20px;overflow:hidden;background:#19191B;box-shadow:0 0 0 1px rgba(245,244,242,.08)}
@@ -78,3 +78,9 @@
 #pfb .agenda{display:flex;gap:14px;align-items:baseline;padding-top:6px;font-size:clamp(14px,1.2vw,17px);line-height:1.6;color:#BBBABE}
 #pfb .agenda[hidden]{display:none}
 #pfb .agenda b{flex:none;font:500 12px "JetBrains Mono",monospace;letter-spacing:.12em;color:#A5A5AB}
+
+#pfb .foot{flex:none;height:72px;padding:0 clamp(20px,3vw,40px);display:flex;align-items:center;gap:20px;border-top:1px solid #303031;background:#101011}
+#pfb .foot .segs{flex:1 1 0}
+#pfb .foot .ctl{gap:12px}
+#pfb .foot .ar{width:44px;height:44px}
+#pfb .top{display:none}
