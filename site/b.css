@@ -253,3 +253,6 @@
 #pfb .nav .proj .ic svg{width:17px;height:17px}
 #pfb #pfb-p0 .ic svg{width:28px;height:28px}
 #pfb .nav .proj{gap:12px}
+#pfb .nav>.proj,#pfb .nav>.sub+.proj,#pfb .nav>.more+.proj{margin-top:12px}
+#pfb .nav>.lab+.proj{margin-top:8px}
+#pfb .nav>.proj{min-height:48px}
