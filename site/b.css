@@ -183,3 +183,6 @@
 #pfb header,#pfb .foot{padding-left:var(--al,clamp(20px,3vw,40px));padding-right:var(--ar,clamp(20px,3vw,40px))}
 #pfb .foot .links{padding:4px 0 0}
 #pfb .foot{background:rgba(25,25,25,.9)}
+#pfb .half img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+#pfb .half.big{display:flex;align-items:center;justify-content:center;background:#FF9D76}
+#pfb .half.big span{font:700 min(15cqw,30cqh)/1 Inter,sans-serif;letter-spacing:-.045em;color:#101011;white-space:nowrap}
