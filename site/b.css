@@ -244,3 +244,8 @@
 #pfb .nav .more:hover{color:#F5F4F2}
 #pfb .nav .more svg{transition:transform .2s ease}
 #pfb .nav .more.open svg{transform:rotate(-90deg)}
+#pfb .nav>*{flex:none}
+#pfb .foot .agenda span{font-size:16px}
+#pfb .foot .agenda .wr,#pfb .foot .agenda .wr b.sec{font-size:16px}
+#pfb .foot .agenda .wr svg.dots{width:18px;height:18px}
+#pfb .foot .agenda .wr svg.chev{width:12px;height:12px}
