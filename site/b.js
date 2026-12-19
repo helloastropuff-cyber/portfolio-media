@@ -35,7 +35,7 @@ $('pfb-body').innerHTML=(c.kick||c.h?'<div class="hh">'+(c.kick?'<div class="kic
 
 pagesEls.forEach(function(e,k){e.style.display=k===P?'':'none';$('pfb-p'+k).className='proj'+(k===P?' on':'')});$('pfb-proj').textContent=PN[P];
 [].forEach.call(pagesEls[P].children,function(b,k){b.className='pg'+(k===i?' on':'');if(k===i)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
-(function(){var sb=pagesEls[P],on=sb.children[i];if(on)sb.scrollTop=Math.max(0,on.offsetTop-sb.clientHeight/2+on.offsetHeight/2)})();
+(function(){var sb=pagesEls[P],on=sb.children[i];if(on){var a=sb.children[0],p=sb.children.length>1?sb.children[1].offsetTop-a.offsetTop:on.offsetHeight+2,rows=Math.max(1,Math.floor((sb.clientHeight+2)/p)),s=Math.max(0,Math.min(i-1,sb.children.length-rows));sb.scrollTop=s*p}})();
 $('pfb-prev').disabled=i===0;$('pfb-next').disabled=i===n-1;
 document.title=c.label+' \u00b7 '+PN[P]+' \u00b7 Moriel Drouianov';align();
 }
