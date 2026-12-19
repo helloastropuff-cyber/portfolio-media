@@ -207,3 +207,5 @@
 #pfb .ar:not(:disabled):hover{background:#252527;border-color:#4A4A4D}
 #pfb .send:hover{filter:brightness(1.1)}
 }
+#pfb .nav .proj .chv{transition:transform .2s ease}
+#pfb .nav .proj.on.cl .chv{transform:rotate(-90deg)}
