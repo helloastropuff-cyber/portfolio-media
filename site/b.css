@@ -214,3 +214,33 @@
 #pfb .foot .agenda .wr b.sec{font-size:14px;font-weight:400;color:#A5A5AB}
 #pfb .foot .agenda .wr svg.dots{width:16px;height:16px}
 #pfb .foot .agenda .wr svg.chev{width:11px;height:11px;color:#A5A5AB}
+
+/* tree hierarchy rail */
+#pfb .nav{gap:0}
+#pfb .nav>.proj{position:relative;margin-top:4px;padding-left:30px;min-height:44px;border-radius:12px}
+#pfb .nav>.lab+.proj{margin-top:8px}
+#pfb .nav>.sub+.proj,#pfb .nav>.more+.proj{margin-top:4px}
+#pfb .nav>.sub+.proj::before,#pfb .nav>.more+.proj::before{display:none}
+#pfb .nav .proj .chv{position:absolute;left:10px;top:50%;width:10px;height:10px;margin-top:-5px;display:flex!important;align-items:center;justify-content:center;transform:none;color:#8C8C92}
+#pfb .nav .proj .chv svg{display:none}
+#pfb .nav .proj .chv::before{content:"";border-left:4.5px solid transparent;border-right:4.5px solid transparent;border-top:5.5px solid currentColor}
+#pfb .nav .proj:not(.on) .chv,#pfb .nav .proj.on.cl .chv{transform:rotate(-90deg)}
+#pfb .nav .proj.on .chv{color:#F5F4F2}
+#pfb .nav .proj.on{background:#232326;color:#F5F4F2}
+#pfb .nav .proj.on:not(.cl){border-radius:12px 12px 0 0}
+#pfb .nav .proj.on:hover{background:#232326}
+#pfb .nav .sub{margin:0!important;padding:2px 8px 2px 0;border-left:0;background:#232326;max-height:166px}
+#pfb .nav .sub .pg{position:relative;margin-left:34px;width:calc(100% - 34px);padding:0 10px 0 12px;min-height:40px;border-radius:8px;background:transparent;color:#A5A5AB;font-size:14px;font-weight:400}
+#pfb .nav .sub .pg svg{display:none}
+#pfb .nav .sub .pg::before{content:"";position:absolute;left:-19px;top:50%;width:15px;height:1px;background:#3A3A3C}
+#pfb .nav .sub .pg::after{content:"";position:absolute;left:-19px;top:0;bottom:-2px;width:1px;background:#3A3A3C}
+#pfb .nav .sub .pg:last-child::after{bottom:50%}
+#pfb .nav .sub .pg em{width:15px;height:15px;border-radius:0;opacity:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FF9D76' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/15px 15px no-repeat}
+#pfb .nav .sub .pg.on{background:transparent;color:#F5F4F2;font-weight:500}
+#pfb .nav .sub .pg.on em{opacity:1}
+#pfb .nav .sub .pg:hover{background:rgba(255,255,255,.05);color:#F5F4F2}
+#pfb .nav .sub.all{max-height:none}
+#pfb .nav .more{display:flex;align-items:center;gap:6px;width:100%;min-height:40px;margin:0;padding:0 12px 4px 46px;border:0;border-radius:0 0 12px 12px;background:#232326;color:#A5A5AB;font:500 13px/1 Inter,system-ui,sans-serif;text-align:left;cursor:pointer;transition:color .15s ease}
+#pfb .nav .more:hover{color:#F5F4F2}
+#pfb .nav .more svg{transition:transform .2s ease}
+#pfb .nav .more.open svg{transform:rotate(-90deg)}
