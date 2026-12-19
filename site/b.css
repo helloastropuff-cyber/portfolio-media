@@ -195,3 +195,15 @@
 #pfb .nav .proj:not(.on) .chv{display:flex;transform:rotate(-90deg);color:#77777D}
 #pfb .nav .sub{scroll-snap-type:y mandatory}
 #pfb .nav .sub>.pg{scroll-snap-align:start}
+#pfb .pg,#pfb .chip,#pfb .ar,#pfb .send,#pfb .nav .proj,#pfb .lk{cursor:pointer;transition:background-color .15s ease,border-color .15s ease,color .15s ease,filter .15s ease}
+#pfb .ar:disabled{cursor:default}
+#pfb .nav .proj:has(.soon){cursor:default}
+@media (hover:hover){
+#pfb .nav .proj:not(.on):not(:has(.soon)):hover{background:#222224;color:#F5F4F2}
+#pfb .nav .proj.on:hover{background:#2B2B2E}
+#pfb .pg:not(.on):hover{background:rgba(255,255,255,.07);color:#FFFFFF}
+#pfb .pg.on:hover{background:rgba(255,157,118,.22)}
+#pfb .chip:hover{background:#232326;border-color:#5A5A5D}
+#pfb .ar:not(:disabled):hover{background:#252527;border-color:#4A4A4D}
+#pfb .send:hover{filter:brightness(1.1)}
+}
