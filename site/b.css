@@ -209,3 +209,8 @@
 }
 #pfb .nav .proj .chv{transition:transform .2s ease}
 #pfb .nav .proj.on.cl .chv{transform:rotate(-90deg)}
+#pfb .foot .agenda span{font:400 14px/1.6 Inter,system-ui,sans-serif;color:#F5F4F2;min-height:calc(3 * 1.6em)}
+#pfb .foot .agenda .wr{font:400 14px/1 Inter,system-ui,sans-serif;color:#A5A5AB;gap:8px}
+#pfb .foot .agenda .wr b.sec{font-size:14px;font-weight:400;color:#A5A5AB}
+#pfb .foot .agenda .wr svg.dots{width:16px;height:16px}
+#pfb .foot .agenda .wr svg.chev{width:11px;height:11px;color:#A5A5AB}
