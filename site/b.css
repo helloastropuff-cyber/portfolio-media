@@ -282,3 +282,4 @@
 #pfb .nav .sub .pg em{margin-left:4px}
 @media (max-width:767px){#pfb .rail .nav{overflow:auto}#pfb .nav .sub{flex:none!important;max-height:200px!important}}
 #pfb .nav .sub{position:relative}
+#pfb .nav .sub{flex:0 1 auto!important;max-height:349px!important}
