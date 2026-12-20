@@ -319,3 +319,12 @@
 #pfb .guide{order:3;display:flex!important;flex:none;padding:18px 16px 88px!important;border-top:1px solid #303031;background:#19191B}
 #pfb .guide .ask input{font-size:16px}
 }
+
+/* header title pill */
+#pfb header .crumb{display:none!important}
+#pfb header .ttl{min-width:0;flex:0 1 auto;display:flex;align-items:center;gap:10px;height:40px;padding:0 16px 0 9px;border:1px solid #3A3A3C;border-radius:12px;background:#232325;color:#F5F4F2;font:400 15px/1 Inter,system-ui,sans-serif;white-space:nowrap}
+#pfb header .ttl .ic{flex:none;width:24px;height:24px;border-radius:7px;display:flex;align-items:center;justify-content:center;overflow:hidden;font-size:13px;font-weight:600}
+#pfb header .ttl .ic svg{width:15px;height:15px}
+#pfb header .ttl .ic svg[viewBox^="89"]{width:24px;height:24px}
+#pfb header .ttl .tt{min-width:0;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:767px){#pfb header .ttl{height:36px;padding:0 12px 0 7px;gap:8px;font-size:13.5px;border-radius:10px}#pfb header .ttl .ic{width:22px;height:22px}#pfb header .ttl .ic svg[viewBox^="89"]{width:22px;height:22px}}
