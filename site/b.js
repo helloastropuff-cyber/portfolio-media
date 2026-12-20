@@ -40,7 +40,7 @@ $('pfb-prev').disabled=i===0;$('pfb-next').disabled=i===n-1;
 document.title=c.label+' \u00b7 '+PN[P]+' \u00b7 Moriel Drouianov';align();
 }
 function goP(pj,k){if(P!==pj){P=pj;D=pj?BB:GC;n=D.length}go(k)}
-function go(k){i=Math.max(0,Math.min(n-1,k));CL=false;render();$('pfb-scroll').scrollTop=0;try{history.replaceState(null,'','#'+(P?'b':'p')+(i+1))}catch(e){}}
+function go(k){i=Math.max(0,Math.min(n-1,k));CL=false;render();$('pfb-scroll').scrollTop=0;try{if(window.matchMedia&&matchMedia('(max-width:767px)').matches){var mn=document.querySelector('#pfb main');if(mn&&mn.getBoundingClientRect().top<-2)mn.scrollIntoView({behavior:'smooth',block:'start'})}}catch(e){}try{history.replaceState(null,'','#'+(P?'b':'p')+(i+1))}catch(e){}}
 $('pfb-prev').onclick=function(){go(i-1)};$('pfb-next').onclick=function(){go(i+1)};
 document.addEventListener('keydown',function(e){if(e.target&&/input|textarea/i.test(e.target.tagName))return;if(e.key==='ArrowRight')go(i+1);if(e.key==='ArrowLeft')go(i-1)});
 var KW=[[/round|fund|raise|25m|series|invest/i,7],[/benefit|telemetry|fidelity|ebpf/i,2],[/map|service|network|checkout|payment/i,10],[/grafana|plugin|poc|strategy|design partner/i,3],[/first|screen|mvp/i,1],[/voice|brand|website|marketing|blog|beta|invite/i,8],[/value|feature|protocol|partner|priorit/i,4],[/trace|filter|discover|search|detail/i,9],[/early|days|issue|signal|latency|traffic|error|saturat|loop/i,3],[/resource|memory|oom|limit|restart|container/i,11],[/timeline|clock|change|spike/i,12],[/buzz|feedback|big team/i,5],[/self-serve|self serve|alone|anywhere|helm|install|deploy/i,6],[/grow|signup|sign up|free|plan|self|stripe|pricing/i,13],[/perspective|user|alice|escher|learn/i,14],[/overview|who|about|join|seed|found|start|begin|hello|hi\b/i,0]];
