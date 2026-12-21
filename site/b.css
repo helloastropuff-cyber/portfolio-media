@@ -328,3 +328,12 @@
 #pfb header .ttl .ic svg[viewBox^="89"]{width:24px;height:24px}
 #pfb header .ttl .tt{min-width:0;overflow:hidden;text-overflow:ellipsis}
 @media (max-width:767px){#pfb header .ttl{height:36px;padding:0 12px 0 7px;gap:8px;font-size:13.5px;border-radius:10px}#pfb header .ttl .ic{width:22px;height:22px}#pfb header .ttl .ic svg[viewBox^="89"]{width:22px;height:22px}}
+
+/* header tags */
+#pfb header .ttls{min-width:0;flex:0 1 auto;display:flex;align-items:center;gap:8px;overflow-x:auto;scrollbar-width:none}
+#pfb header .ttls::-webkit-scrollbar{display:none}
+#pfb header .ttl{flex:none}
+#pfb header .ttl .ico{background:#2F2F32;color:#F5F4F2}
+#pfb header .ttl .ico svg{width:15px;height:15px}
+#pfb header .ttl .emo{background:#2F2F32;font-size:14px;line-height:1}
+@media (max-width:767px){#pfb header .cnt{display:none}#pfb header .ttls{gap:6px;margin-right:4px}}
