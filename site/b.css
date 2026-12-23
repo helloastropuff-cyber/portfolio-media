@@ -337,3 +337,4 @@
 #pfb header .ttl .ico svg{width:15px;height:15px}
 #pfb header .ttl .emo{background:#2F2F32;font-size:14px;line-height:1}
 @media (max-width:767px){#pfb header .cnt{display:none}#pfb header .ttls{gap:6px;margin-right:4px}}
+#pfb .foot .agenda:not(.busy) .wr svg.dots{display:none}
