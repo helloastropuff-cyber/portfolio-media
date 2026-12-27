@@ -372,3 +372,4 @@
 #pfb .foot .ctl{flex:none;margin-left:auto;display:flex;align-items:center;gap:12px}
 @media (max-width:767px){#pfb header .role{font-size:13px}#pfb .foot .ctl{display:none}}
 @media (max-width:767px){#pfb header .role{font-size:12px!important;letter-spacing:-.01em}#pfb .foot .lk span{white-space:nowrap}#pfb .foot .lk{padding:0 14px!important}}
+@media (max-width:767px){#pfb header .role{font-size:11.5px!important}#pfb header .ar{width:36px!important;height:36px!important}#pfb header .ctl{gap:6px!important}#pfb header .ttls{margin-right:2px!important}}
