@@ -488,3 +488,9 @@
 #pfb.nsimple .rail .ask{background:#1F1E1C;border-color:rgba(255,255,255,.1)}
 #pfb .prog{gap:2px!important}
 #pfb.nsimple .nav .sec{color:#A2A1A1}#pfb.nsimple .nav .sec:hover{color:#D6D5D4}
+#pfb .nav .sub .pg .ci{display:none}
+#pfb.nsimple .nav .sub .pg .ci{flex:none;display:flex;align-items:center;justify-content:center;width:20px;height:20px;color:#EBEBEB}
+#pfb.nsimple .nav .sub .pg .ci svg{display:block!important;width:18px;height:18px}
+#pfb.nsimple .nav .sub .pg{gap:12px!important}
+#pfb.nsimple .nav .sub .pg .tx b,#pfb.nsimple .nav .sub .pg.on .tx b{color:#EBEBEB}
+@media (max-width:767px){#pfb.nsimple .nav .sub .pg .ci{display:none}}

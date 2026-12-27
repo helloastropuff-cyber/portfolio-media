@@ -71,7 +71,7 @@ requestAnimationFrame(tick)})();
 (function(){if(!/[?&]nav=simple/.test(location.search))return;var root=document.getElementById('pfb');root.classList.add('nsimple');var nav=root.querySelector('.nav');
 var NM=['groundcover','Beach Bum Games','Artos'],OPEN=[P===0,P===1],lastP=P,H=[];
 function mk(k){var b=document.createElement('button');b.type='button';b.className='sec'+(k===2?' dis':'');b.innerHTML='<span class="nm">'+NM[k]+'</span><span class="cv">'+ic('<path d="M9 6l6 6-6 6"/>',14)+'</span>'+(k===2?'<em class="sn">Soon</em>':'<i class="dt"></i>');if(k<2){b.setAttribute('aria-expanded','false');b.onclick=function(){OPEN[k]=!OPEN[k];sync()}}else{b.disabled=true;b.title='Coming soon'}return b}
-for(var k=0;k<3;k++){H[k]=mk(k)}
+for(var k=0;k<3;k++){H[k]=mk(k)}[[pagesEls[0],GC],[pagesEls[1],BB]].forEach(function(x){[].forEach.call(x[0].children,function(b,j){var c=x[1][j];if(!c||b.querySelector('.ci'))return;var sp=document.createElement('span');sp.className='ci';sp.innerHTML=ic('<path d="'+c.icon+'"/>',18);b.insertBefore(sp,b.firstChild)})});
 nav.insertBefore(H[0],pagesEls[0]);nav.insertBefore(H[1],pagesEls[1]);nav.appendChild(H[2]);
 function sync(){if(P!==lastP){OPEN[P]=true;lastP=P}
 for(var k=0;k<2;k++){var sb=pagesEls[k];sb.style.display=OPEN[k]?'':'none';H[k].classList.toggle('open',OPEN[k]);H[k].classList.toggle('has',!OPEN[k]&&k===P);H[k].setAttribute('aria-expanded',OPEN[k]?'true':'false');[].forEach.call(sb.children,function(c){c.classList.remove('cut')})}
