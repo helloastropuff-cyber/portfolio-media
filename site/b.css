@@ -389,3 +389,15 @@
 #pfb .prog .sg:focus-visible{outline:2px solid #FF9D76;outline-offset:2px;border-radius:6px}
 @media (max-width:767px){#pfb .prog{position:static;gap:5px;margin:0 0 2px}#pfb .prog .tr{height:4px}}
 @media (min-width:768px){#pfb .foot{padding-top:22px!important}#pfb .prog{top:12px}}
+/* dropdown orange; chapter highlight grey; list end separated */
+#pfb .nav .ddb{border-color:#FF9D76;background:rgba(255,157,118,.1)}
+#pfb .nav .ddb:hover{border-color:#FFB08F;background:rgba(255,157,118,.15)}
+#pfb .nav .ddb .cv{color:#FF9D76}
+#pfb .nav .ddb:focus-visible{outline:2px solid #FF9D76;outline-offset:2px}
+#pfb .nav .sub .pg.on{background:#2C2C2F!important;border-color:#45454A!important}
+#pfb .nav .sub .pg.on em{filter:grayscale(1) brightness(2.2)}
+#pfb .nav .sub .pg:hover{background:#28282B!important}
+#pfb .nav .sub .pg:focus-visible{outline:2px solid #6E6E74;outline-offset:1px}
+#pfb .nav .sub{-webkit-mask-image:linear-gradient(to bottom,#000 calc(100% - 40px),rgba(0,0,0,.15));mask-image:linear-gradient(to bottom,#000 calc(100% - 40px),rgba(0,0,0,.15));padding-bottom:0!important;border-bottom:1px solid #2E2E31;box-sizing:content-box}
+#pfb .nav .sub.end{-webkit-mask-image:none;mask-image:none}
+@media (max-width:767px){#pfb .nav .sub{-webkit-mask-image:none;mask-image:none;padding-bottom:2px!important;max-height:none!important;border-bottom:0}}
