@@ -378,3 +378,13 @@
 #pfb .nav .sub{max-height:305px!important}
 @media (max-width:767px){#pfb .nav .sub{max-height:none!important}}
 #pfb .nav .sub{max-height:313px!important}@media (max-width:767px){#pfb .nav .sub{max-height:none!important}}
+/* autoplay progress bar */
+#pfb .foot{position:relative}
+#pfb .prog{position:absolute;left:var(--al,40px);right:var(--ar,40px);top:8px;display:flex;gap:8px;z-index:2}
+#pfb .prog .sg{flex:1 1 0;min-width:0;height:18px;padding:0;margin:0;border:0;background:transparent;cursor:pointer;display:flex;align-items:center}
+#pfb .prog .tr{position:relative;display:block;width:100%;height:6px;border-radius:999px;background:#2E2E31;overflow:hidden;transition:background-color .15s ease}
+#pfb .prog .sg:hover .tr{background:#3C3C40}
+#pfb .prog .tr i{position:absolute;left:0;top:0;bottom:0;width:0;background:#FF9D76;border-radius:inherit}
+#pfb .prog .sg.done .tr i{width:100%!important}
+#pfb .prog .sg:focus-visible{outline:2px solid #FF9D76;outline-offset:2px;border-radius:6px}
+@media (max-width:767px){#pfb .prog{position:static;gap:5px;margin:0 0 2px}#pfb .prog .tr{height:4px}}
