@@ -363,3 +363,11 @@
 #pfb .nav .ddm .proj.dis .ic{opacity:.6}
 #pfb .nav .ddm .proj .sn{font:500 10.5px/1 "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:#8C8C92;border:1px solid #3A3A3C;border-radius:999px;padding:4px 8px;font-style:normal}
 @media (max-width:767px){#pfb .nav .dd{margin:0 16px!important}#pfb .nav .ddb{height:50px}}
+/* header: role line + links; footer: counter + arrows */
+#pfb header .ttls{flex:1 1 auto}
+#pfb header .role{display:block;min-width:0;font:400 15px/1.2 "JetBrains Mono",ui-monospace,monospace;color:#FF9D76;letter-spacing:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#pfb header .links{flex:none;margin-left:auto;display:flex;flex-direction:row;gap:10px;padding:0;width:auto}
+#pfb header .lk{height:40px;min-height:0;padding:0 14px;gap:10px;border:1px solid #303031;border-radius:10px;background:#19191B;color:#F5F4F2;font:500 14px/1 Inter,system-ui,sans-serif;text-decoration:none;display:inline-flex;align-items:center}
+#pfb header .lk:hover{background:#232326;border-color:#4a4a4d}
+#pfb .foot .ctl{flex:none;margin-left:auto;display:flex;align-items:center;gap:12px}
+@media (max-width:767px){#pfb header .role{font-size:13px}#pfb .foot .ctl{display:none}}
