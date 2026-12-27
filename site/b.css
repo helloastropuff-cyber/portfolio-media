@@ -398,6 +398,8 @@
 #pfb .nav .sub .pg.on em{filter:grayscale(1) brightness(2.2)}
 #pfb .nav .sub .pg:hover{background:#28282B!important}
 #pfb .nav .sub .pg:focus-visible{outline:2px solid #6E6E74;outline-offset:1px}
-#pfb .nav .sub{-webkit-mask-image:linear-gradient(to bottom,#000 calc(100% - 40px),rgba(0,0,0,.15));mask-image:linear-gradient(to bottom,#000 calc(100% - 40px),rgba(0,0,0,.15));padding-bottom:0!important;border-bottom:1px solid #2E2E31;box-sizing:content-box}
+#pfb .nav .sub{-webkit-mask-image:linear-gradient(to bottom,#000 calc(100% - 40px),rgba(0,0,0,.15));mask-image:linear-gradient(to bottom,#000 calc(100% - 40px),rgba(0,0,0,.15));padding-bottom:0!important;border-bottom:0;box-sizing:content-box}
 #pfb .nav .sub.end{-webkit-mask-image:none;mask-image:none}
 @media (max-width:767px){#pfb .nav .sub{-webkit-mask-image:none;mask-image:none;padding-bottom:2px!important;max-height:none!important;border-bottom:0}}
+#pfb .nav::after{content:"";display:block;flex:none;height:1px;margin:14px 2px 0;background:#343437}
+@media (max-width:767px){#pfb .nav::after{display:none}}
