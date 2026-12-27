@@ -475,3 +475,14 @@
 #pfb .rail .mem a:hover{background:#353538}
 #pfb .rail .mem hr{border:0;height:1px;background:#3D3D40;margin:6px 4px}
 @media (max-width:767px){#pfb .rail .me{display:none}}
+/* simple variant: warm sidebar #282624 */
+#pfb.nsimple .rail{background:#282624!important;border-right-color:rgba(255,255,255,.07)!important}
+#pfb.nsimple .rail .id,#pfb.nsimple .rail .guide,#pfb.nsimple .rail .me{border-color:rgba(255,255,255,.07)!important;background:transparent!important}
+#pfb.nsimple .nav .sub .pg.on{background:#3B3936!important}
+#pfb.nsimple .nav .sub .pg:hover{background:#33312E!important}
+#pfb.nsimple .rail .meb:hover,#pfb.nsimple .rail .me.open .meb{background:#33312E}
+#pfb.nsimple .rail .mem{background:#302E2B;border-color:#3D3A37}
+#pfb.nsimple .rail .mem a:hover{background:#3B3936}
+#pfb.nsimple .rail .chip{background:transparent;border-color:rgba(255,255,255,.12)}
+#pfb.nsimple .rail .chip:hover{background:#33312E}
+#pfb.nsimple .rail .ask{background:#1F1E1C;border-color:rgba(255,255,255,.1)}
