@@ -457,3 +457,4 @@
 #pfb.nsimple .nav .sub .pg em{display:none!important}
 #pfb.nsimple .nav .sub .pg:hover{background:#2C2C2F!important}
 @media (max-width:767px){#pfb.nsimple .nav .sec{display:none!important}#pfb.nsimple .nav .dd{display:block!important}#pfb.nsimple .rail .nav{overflow:visible!important;padding-top:14px!important}#pfb.nsimple .nav .sub{flex-direction:row!important;overflow-x:auto!important;padding:0 16px 2px!important;margin:12px 0 0!important;gap:8px!important}}
+#pfb.nsimple .nav .sub{flex:none!important;min-height:auto!important}#pfb.nsimple .nav>*{flex-shrink:0!important}
