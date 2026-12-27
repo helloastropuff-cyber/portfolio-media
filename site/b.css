@@ -424,3 +424,4 @@
 #pfb .nav .sub .pg em{display:none}
 #pfb .nav .more{display:none!important}
 }
+#pfb .nav .sub{-webkit-mask-image:none!important;mask-image:none!important}
