@@ -388,3 +388,4 @@
 #pfb .prog .sg.done .tr i{width:100%!important}
 #pfb .prog .sg:focus-visible{outline:2px solid #FF9D76;outline-offset:2px;border-radius:6px}
 @media (max-width:767px){#pfb .prog{position:static;gap:5px;margin:0 0 2px}#pfb .prog .tr{height:4px}}
+@media (min-width:768px){#pfb .foot{padding-top:22px!important}#pfb .prog{top:12px}}
