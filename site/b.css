@@ -425,3 +425,11 @@
 #pfb .nav .more{display:none!important}
 }
 #pfb .nav .sub{-webkit-mask-image:none!important;mask-image:none!important}
+/* list: first 5 + View all row, no inner scroll */
+#pfb .nav .sub{max-height:none!important;overflow:visible!important}
+#pfb .nav .sub .pg.cut{display:none!important}
+#pfb .nav .sub .pg:focus{outline:none}
+#pfb .nav .sub .pg:focus-visible{outline:2px solid #6E6E74!important;outline-offset:-2px}
+#pfb .nav .more{height:36px;min-height:36px;padding:0 12px 0 18px!important;font:400 14.5px/1.2 Inter,system-ui,sans-serif;color:#7E7E84;border-radius:0 8px 8px 0}
+#pfb .nav .more:hover{background:rgba(255,255,255,.05);color:#E4E3E1}
+@media (max-width:767px){#pfb .nav .sub{overflow-x:auto!important;overflow-y:hidden!important}#pfb .nav .sub .pg.cut{display:flex!important}}
