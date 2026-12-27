@@ -40,7 +40,7 @@ $('pfb-prev').disabled=i===0;$('pfb-next').disabled=i===n-1;
 document.title=c.label+' \u00b7 '+PN[P]+' \u00b7 Moriel Drouianov';updTtl();align();
 }
 function goP(pj,k){if(P!==pj){P=pj;D=pj?BB:GC;n=D.length}go(k)}
-function go(k){i=Math.max(0,Math.min(n-1,k));CL=false;render();$('pfb-scroll').scrollTop=0;try{if(window.matchMedia&&matchMedia('(max-width:767px)').matches){var mn=document.querySelector('#pfb main');if(mn&&mn.getBoundingClientRect().top<-2)mn.scrollIntoView({behavior:'smooth',block:'start'})}}catch(e){}try{history.replaceState(null,'','#'+(P?'b':'p')+(i+1))}catch(e){}}
+function go(k){i=Math.max(0,Math.min(n-1,k));CL=false;render();$('pfb-scroll').scrollTop=0;try{if(!window.__pfbAuto&&window.matchMedia&&matchMedia('(max-width:767px)').matches){var mn=document.querySelector('#pfb main');if(mn&&mn.getBoundingClientRect().top<-2)mn.scrollIntoView({behavior:'smooth',block:'start'})}}catch(e){}try{history.replaceState(null,'','#'+(P?'b':'p')+(i+1))}catch(e){}}
 $('pfb-prev').onclick=function(){go(i-1)};$('pfb-next').onclick=function(){go(i+1)};
 document.addEventListener('keydown',function(e){if(e.target&&/input|textarea/i.test(e.target.tagName))return;if(e.key==='ArrowRight')go(i+1);if(e.key==='ArrowLeft')go(i-1)});
 var KW=[[/round|fund|raise|25m|series|invest/i,7],[/benefit|telemetry|fidelity|ebpf/i,2],[/map|service|network|checkout|payment/i,10],[/grafana|plugin|poc|strategy|design partner/i,3],[/first|screen|mvp/i,1],[/voice|brand|website|marketing|blog|beta|invite/i,8],[/value|feature|protocol|partner|priorit/i,4],[/trace|filter|discover|search|detail/i,9],[/early|days|issue|signal|latency|traffic|error|saturat|loop/i,3],[/resource|memory|oom|limit|restart|container/i,11],[/timeline|clock|change|spike/i,12],[/buzz|feedback|big team/i,5],[/self-serve|self serve|alone|anywhere|helm|install|deploy/i,6],[/grow|signup|sign up|free|plan|self|stripe|pricing/i,13],[/perspective|user|alice|escher|learn/i,14],[/overview|who|about|join|seed|found|start|begin|hello|hi\b/i,0]];
@@ -52,4 +52,19 @@ vs.sort(function(a,b){return Math.abs(a[0]-i)-Math.abs(b[0]-i)});
 var pre=document.createElement('div');pre.style.cssText='position:absolute;width:0;height:0;overflow:hidden;opacity:0;pointer-events:none';pre.setAttribute('aria-hidden','true');
 vs.forEach(function(p){if(seen[p[1]])return;seen[p[1]]=1;var v=document.createElement('video');v.muted=true;v.preload='auto';v.playsInline=true;v.src=p[1];pre.appendChild(v)});
 document.body.appendChild(pre)})();
+
+(function(){var ft=document.querySelector('#pfb footer.foot');if(!ft)return;var bar=document.createElement('div');bar.className='prog';bar.id='pfb-prog';bar.setAttribute('role','group');bar.setAttribute('aria-label','Chapter progress');ft.insertBefore(bar,ft.firstChild);
+var A={key:'',t0:0,tot:8000},last=performance.now();
+function txt(c){return c.ag||(P===0&&i===0?AG0:(c.paras||[]).join(' '))}
+function est(c){var t=txt(c)||'',sp=c.spd||1,ms=0;for(var k=0;k<t.length;k++){var ch=t.charAt(k),nx=t.charAt(k+1);var ab=ch==='.'&&(/\w/.test(nx)||/(?:\b\w\.){2,}$/.test(t.slice(0,k+1)));ms+=(ab?57:(/[.!?]/.test(ch)&&nx===' '?900:(/[.,!?]/.test(ch)?320:(ch===' '?50:57))))*sp}return 3000+ms+2500}
+function build(){bar.innerHTML='';for(var k=0;k<n;k++){var b=document.createElement('button');b.type='button';b.className='sg'+(k<i?' done':'')+(k===i?' cur':'');b.setAttribute('aria-label','Go to '+D[k].label);b.innerHTML='<span class="tr"><i></i></span>';(function(k){b.onclick=function(){go(k)}})(k);bar.appendChild(b)}}
+function vidDur(){var m=0;[].forEach.call(document.querySelectorAll('#pfb-media video'),function(v){if(isFinite(v.duration)&&v.duration>0)m=Math.max(m,v.duration*1000)});return m}
+function next(){window.__pfbAuto=true;try{if(i<n-1)go(i+1);else goP(P===0?1:0,0)}finally{window.__pfbAuto=false}}
+function tick(now){var dt=now-last;last=now;if(document.hidden||dt>250)A.t0+=dt;
+var key=P+':'+i;if(key!==A.key){A.key=key;A.t0=now;A.tot=Math.max(est(D[i]),6000);build()}
+var tot=Math.max(A.tot,vidDur()),el=now-A.t0,p=Math.min(1,el/tot),ag=document.getElementById('pfb-ag'),busy=ag&&ag.classList.contains('busy');
+if(busy&&p>=.97){p=.97;A.t0+=dt}
+var cur=bar.children[i];if(cur)cur.querySelector('i').style.width=(p*100).toFixed(2)+'%';
+if(p>=1&&!busy)next();requestAnimationFrame(tick)}
+requestAnimationFrame(tick)})();
 })();
