@@ -458,3 +458,20 @@
 #pfb.nsimple .nav .sub .pg:hover{background:#2C2C2F!important}
 @media (max-width:767px){#pfb.nsimple .nav .sec{display:none!important}#pfb.nsimple .nav .dd{display:block!important}#pfb.nsimple .rail .nav{overflow:visible!important;padding-top:14px!important}#pfb.nsimple .nav .sub{flex-direction:row!important;overflow-x:auto!important;padding:0 16px 2px!important;margin:12px 0 0!important;gap:8px!important}}
 #pfb.nsimple .nav .sub{flex:none!important;min-height:auto!important}#pfb.nsimple .nav>*{flex-shrink:0!important}
+/* profile bar (simple variant) */
+#pfb .rail .me{flex:none;position:relative;padding:10px 12px;border-top:1px solid #303031}
+#pfb .rail .meb{display:flex;align-items:center;gap:10px;max-width:100%;height:46px;padding:0 12px 0 8px;border:0;border-radius:12px;background:transparent;color:#F5F4F2;font:500 15px/1 Inter,system-ui,sans-serif;cursor:pointer;transition:background-color .15s ease}
+#pfb .rail .meb:hover,#pfb .rail .me.open .meb{background:#2A2A2D}
+#pfb .rail .meb .av{flex:none;width:30px;height:30px;border-radius:50%;background:#FF9D76;color:#2A1408;display:flex;align-items:center;justify-content:center;font:600 13px/1 Inter,system-ui,sans-serif}
+#pfb .rail .meb .nm{white-space:nowrap}
+#pfb .rail .meb .rl{color:#8C8C92;font-weight:400;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+#pfb .rail .meb .cv{flex:none;display:flex;color:#8C8C92;transition:transform .2s ease}
+#pfb .rail .me.open .meb .cv{transform:rotate(180deg)}
+#pfb .rail .mem{position:absolute;left:12px;right:12px;bottom:calc(100% + 6px);display:none;flex-direction:column;padding:8px;background:#2A2A2D;border:1px solid #3A3A3D;border-radius:14px;box-shadow:0 16px 40px rgba(0,0,0,.55);z-index:40}
+#pfb .rail .me.open .mem{display:flex}
+#pfb .rail .mem .mh{padding:8px 10px 10px;color:#8C8C92;font:400 13.5px/1.2 Inter,system-ui,sans-serif}
+#pfb .rail .mem a{display:flex;align-items:center;gap:12px;height:40px;padding:0 10px;border-radius:9px;color:#F0EFED;font:400 15px/1 Inter,system-ui,sans-serif;text-decoration:none}
+#pfb .rail .mem a svg{flex:none;color:#D6D6DA}
+#pfb .rail .mem a:hover{background:#353538}
+#pfb .rail .mem hr{border:0;height:1px;background:#3D3D40;margin:6px 4px}
+@media (max-width:767px){#pfb .rail .me{display:none}}
