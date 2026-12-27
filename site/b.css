@@ -338,3 +338,28 @@
 #pfb header .ttl .emo{background:#2F2F32;font-size:14px;line-height:1}
 @media (max-width:767px){#pfb header .cnt{display:none}#pfb header .ttls{gap:6px;margin-right:4px}}
 #pfb .foot .agenda:not(.busy) .wr svg.dots{display:none}
+/* project dropdown */
+#pfb .nav .dd{position:relative;flex:none;margin-top:10px;z-index:20}
+#pfb .nav .ddb{width:100%;display:flex;align-items:center;gap:12px;height:54px;padding:0 14px 0 12px;border:1px solid #38383B;border-radius:14px;background:#232325;color:#F5F4F2;font:500 16px/1 Inter,system-ui,sans-serif;text-align:left;cursor:pointer;transition:background-color .15s ease,border-color .15s ease}
+#pfb .nav .ddb:hover{background:#28282B;border-color:#46464A}
+#pfb .nav .ddb .ic{flex:none;width:30px;height:30px;border-radius:8px;display:flex;align-items:center;justify-content:center;overflow:hidden;font-size:15px;font-weight:600}
+#pfb .nav .ddb .ic svg{width:17px;height:17px}
+#pfb .nav .ddb .ic svg[viewBox^="89"]{width:30px;height:30px}
+#pfb .nav .ddb .nm{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#pfb .nav .ddb .cv{flex:none;display:flex;color:#A5A5AB;transition:transform .2s ease}
+#pfb .nav .dd.open .ddb .cv{transform:rotate(180deg)}
+#pfb .nav .ddm{position:absolute;left:0;right:0;top:calc(100% + 6px);display:none;flex-direction:column;gap:2px;padding:6px;background:#232325;border:1px solid #38383B;border-radius:14px;box-shadow:0 16px 40px rgba(0,0,0,.55)}
+#pfb .nav .dd.open .ddm{display:flex}
+#pfb .nav .ddm .proj{position:static!important;display:flex!important;align-items:center;gap:12px;min-height:46px!important;margin:0!important;padding:0 10px!important;border-radius:10px!important;background:transparent!important;color:#E4E3E1;font:500 15px/1 Inter,system-ui,sans-serif;cursor:pointer}
+#pfb .nav .ddm .proj::before{display:none!important}
+#pfb .nav .ddm .proj .ic{flex:none;width:28px;height:28px;border-radius:8px;display:flex;align-items:center;justify-content:center;overflow:hidden;font-size:14px;font-weight:600}
+#pfb .nav .ddm .proj .ic svg{width:16px;height:16px}
+#pfb .nav .ddm .proj .ic svg[viewBox^="89"]{width:28px;height:28px}
+#pfb .nav .ddm .proj .nm{flex:1;min-width:0}
+#pfb .nav .ddm .proj .ck{display:flex;color:#FF9D76;opacity:0}
+#pfb .nav .ddm .proj.on .ck{opacity:1}
+#pfb .nav .ddm .proj:not(.dis):hover,#pfb .nav .ddm .proj.on{background:#2D2D30!important;color:#F5F4F2}
+#pfb .nav .ddm .proj.dis{cursor:default;color:#77777D}
+#pfb .nav .ddm .proj.dis .ic{opacity:.6}
+#pfb .nav .ddm .proj .sn{font:500 10.5px/1 "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:#8C8C92;border:1px solid #3A3A3C;border-radius:999px;padding:4px 8px;font-style:normal}
+@media (max-width:767px){#pfb .nav .dd{margin:0 16px!important}#pfb .nav .ddb{height:50px}}
