@@ -371,3 +371,4 @@
 #pfb header .lk:hover{background:#232326;border-color:#4a4a4d}
 #pfb .foot .ctl{flex:none;margin-left:auto;display:flex;align-items:center;gap:12px}
 @media (max-width:767px){#pfb header .role{font-size:13px}#pfb .foot .ctl{display:none}}
+@media (max-width:767px){#pfb header .role{font-size:12px!important;letter-spacing:-.01em}#pfb .foot .lk span{white-space:nowrap}#pfb .foot .lk{padding:0 14px!important}}
