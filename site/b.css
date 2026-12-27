@@ -434,3 +434,26 @@
 #pfb .nav .more:hover{background:rgba(255,255,255,.05);color:#E4E3E1}
 @media (max-width:767px){#pfb .nav .sub{overflow-x:auto!important;overflow-y:hidden!important}#pfb .nav .sub .pg.cut{display:flex!important}}
 #pfb .nav .sub.all{flex:0 1 auto!important;min-height:0!important;overflow-y:auto!important;overflow-x:hidden!important;scrollbar-width:thin}@media (max-width:767px){#pfb .nav .sub.all{overflow-x:auto!important;overflow-y:hidden!important}}
+/* ===== simple sidebar variant (?nav=simple) ===== */
+#pfb.nsimple .nav .dd,#pfb.nsimple .nav .lab,#pfb.nsimple .nav .more{display:none!important}
+#pfb.nsimple .rail .nav{overflow-y:auto!important;padding-top:12px!important}
+#pfb.nsimple .nav::after{display:none}
+#pfb.nsimple .nav .sec{flex:none;display:flex;align-items:center;gap:6px;width:100%;height:40px;margin:14px 0 2px;padding:0 12px;border:0;border-radius:10px;background:transparent;color:#8E8E94;font:500 14.5px/1 Inter,system-ui,sans-serif;text-align:left;cursor:pointer;transition:color .15s ease}
+#pfb.nsimple .nav .sec:first-of-type{margin-top:0}
+#pfb.nsimple .nav .sec:hover{color:#D6D6DA}
+#pfb.nsimple .nav .sec .cv{display:flex;transition:transform .2s ease}
+#pfb.nsimple .nav .sec.open .cv{transform:rotate(90deg)}
+#pfb.nsimple .nav .sec .dt{margin-left:auto;width:7px;height:7px;border-radius:50%;background:#FF9D76;opacity:0;transition:opacity .2s}
+#pfb.nsimple .nav .sec.has .dt{opacity:1}
+#pfb.nsimple .nav .sec.dis{color:#5A5A5F;cursor:default}
+#pfb.nsimple .nav .sec .sn{margin-left:auto;font:500 10px/1 "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:#6E6E74;border:1px solid #333336;border-radius:999px;padding:4px 7px;font-style:normal}
+#pfb.nsimple .nav .sec.dis .cv{display:none}
+#pfb.nsimple .nav .sub{margin:0!important;padding:0!important;border-left:0!important;gap:2px!important;max-height:none!important;overflow:visible!important}
+#pfb.nsimple .nav .sub .pg{height:40px;min-height:40px!important;padding:0 12px!important;border-radius:10px!important}
+#pfb.nsimple .nav .sub .pg.cut{display:flex!important}
+#pfb.nsimple .nav .sub .pg .tx b{font:400 15px/1.2 Inter,system-ui,sans-serif;color:#E6E5E3}
+#pfb.nsimple .nav .sub .pg.on{background:#38383B!important;border:0!important}
+#pfb.nsimple .nav .sub .pg.on .tx b{color:#FFFFFF;font-weight:400}
+#pfb.nsimple .nav .sub .pg em{display:none!important}
+#pfb.nsimple .nav .sub .pg:hover{background:#2C2C2F!important}
+@media (max-width:767px){#pfb.nsimple .nav .sec{display:none!important}#pfb.nsimple .nav .dd{display:block!important}#pfb.nsimple .rail .nav{overflow:visible!important;padding-top:14px!important}#pfb.nsimple .nav .sub{flex-direction:row!important;overflow-x:auto!important;padding:0 16px 2px!important;margin:12px 0 0!important;gap:8px!important}}
