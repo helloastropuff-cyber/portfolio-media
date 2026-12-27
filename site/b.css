@@ -486,3 +486,4 @@
 #pfb.nsimple .rail .chip{background:transparent;border-color:rgba(255,255,255,.12)}
 #pfb.nsimple .rail .chip:hover{background:#33312E}
 #pfb.nsimple .rail .ask{background:#1F1E1C;border-color:rgba(255,255,255,.1)}
+#pfb .prog{gap:2px!important}
