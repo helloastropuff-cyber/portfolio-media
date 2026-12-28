@@ -494,3 +494,10 @@
 #pfb.nsimple .nav .sub .pg{gap:12px!important}
 #pfb.nsimple .nav .sub .pg .tx b,#pfb.nsimple .nav .sub .pg.on .tx b{color:#EBEBEB}
 @media (max-width:767px){#pfb.nsimple .nav .sub .pg .ci{display:none}}
+/* dropdown neutral (grey like the hover state) */
+#pfb .nav .ddb{border-color:#3A3A3D!important;background:#2C2C2F!important}
+#pfb .nav .ddb:hover,#pfb .nav .dd.open .ddb{border-color:#48484C!important;background:#333336!important}
+#pfb .nav .ddb .cv{color:#A5A5AB!important}
+#pfb .nav .ddb:focus{outline:none}
+#pfb .nav .ddb:focus-visible{outline:2px solid #6E6E74!important;outline-offset:2px}
+#pfb .nav .ddm .proj .ck{color:#D6D6DA!important}
