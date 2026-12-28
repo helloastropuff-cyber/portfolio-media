@@ -514,3 +514,21 @@
 #pfb .nav .ddb:hover .cv,#pfb .nav .dd.open .ddb .cv{color:#E4E3E1!important}
 #pfb .nav .dd{margin-top:4px!important}
 #pfb .nav .ddm{right:auto!important;min-width:240px}
+/* main: all projects as section headers (no dropdown) */
+#pfb.nsec .nav .dd{display:none!important}
+#pfb.nsec .nav .sec{flex:none;display:flex;align-items:center;gap:6px;width:100%;height:36px;margin:10px 0 0;padding:0 12px;border:0;border-radius:8px;background:transparent;color:#A2A1A1;font:500 15px/1 Inter,system-ui,sans-serif;text-align:left;cursor:pointer;transition:color .15s ease}
+#pfb.nsec .nav .lab+.sec,#pfb.nsec .nav .lab+.dd+.sec{margin-top:4px}
+#pfb.nsec .nav .sec:hover{color:#E4E3E1}
+#pfb.nsec .nav .sec .cv{display:flex;transition:transform .2s ease}
+#pfb.nsec .nav .sec .cv svg{width:15px;height:15px}
+#pfb.nsec .nav .sec.open .cv{transform:rotate(90deg)}
+#pfb.nsec .nav .sec .dt{margin-left:auto;width:7px;height:7px;border-radius:50%;background:#FF9D76;opacity:0;transition:opacity .2s}
+#pfb.nsec .nav .sec.has .dt{opacity:1}
+#pfb.nsec .nav .sec.dis{color:#5E5E63;cursor:default}
+#pfb.nsec .nav .sec.dis .cv{display:none}
+#pfb.nsec .nav .sec .sn{margin-left:auto;font:500 10px/1 "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:#6E6E74;border:1px solid #333336;border-radius:999px;padding:4px 7px;font-style:normal}
+#pfb.nsec:not(.nsimple) .nav .sub{margin-top:4px!important}
+#pfb.nsec:not(.nsimple) .rail .nav{overflow-y:auto!important}
+#pfb.nsec:not(.nsimple) .nav>*{flex-shrink:0!important}
+#pfb.nsec:not(.nsimple) .nav .sub.all{overflow:visible!important}
+@media (max-width:767px){#pfb.nsec .nav .sec{display:none!important}#pfb.nsec .nav .dd{display:block!important}}
