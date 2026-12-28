@@ -549,3 +549,5 @@
 /* no "Selected work" label; projects start 42px lower */
 #pfb .nav .lab{display:none!important}
 #pfb.nsec .nav .lab+.sec,#pfb.nsec .nav .lab+.dd+.sec{margin-top:68px!important}
+/* no divider under the projects */
+#pfb .nav::after{display:none!important}
