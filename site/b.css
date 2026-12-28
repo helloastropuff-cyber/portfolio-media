@@ -540,3 +540,9 @@
 #pfb .nav .qk .qi svg{width:20px;height:20px;flex:none;color:#E4E3E1}
 #pfb.nsimple .nav .qk .qi:hover{background:#3B3936}
 @media (max-width:767px){#pfb .nav .qk{display:none!important}}
+/* portfolio guide removed */
+#pfb .guide{display:none!important}
+#pfb .nav .qk .qask{display:flex;align-items:center;gap:8px;height:40px;margin:0;padding:0 6px 0 12px;border-radius:8px;background:#2C2C2F;border:1px solid #3A3A3D}
+#pfb .nav .qk .qask input{flex:1;min-width:0;height:100%;border:0;outline:0;background:transparent;color:#F5F4F2;font:500 15px/1 Inter,system-ui,sans-serif;padding:0}
+#pfb .nav .qk .qask input::placeholder{color:#8A8A90}
+#pfb .nav .qk .qask .send{width:28px;height:28px;flex:none}
