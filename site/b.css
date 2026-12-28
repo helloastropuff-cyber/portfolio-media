@@ -546,3 +546,6 @@
 #pfb .nav .qk .qask input{flex:1;min-width:0;height:100%;border:0;outline:0;background:transparent;color:#F5F4F2;font:500 15px/1 Inter,system-ui,sans-serif;padding:0}
 #pfb .nav .qk .qask input::placeholder{color:#8A8A90}
 #pfb .nav .qk .qask .send{width:28px;height:28px;flex:none}
+/* no "Selected work" label; projects start 42px lower */
+#pfb .nav .lab{display:none!important}
+#pfb.nsec .nav .lab+.sec,#pfb.nsec .nav .lab+.dd+.sec{margin-top:68px!important}
